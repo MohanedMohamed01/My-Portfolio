@@ -1,0 +1,22 @@
+
+:root {
+  /* Background */
+  --bg-primary: #0b0d12;
+  --bg-secondary: #151922;
+  --bg-card: #1a1f2a;
+
+  /* Colors */
+  --accent-primary: #a78bfa;
+  --accent-secondary: #8b5cf6;
+
+  /* Text */
+  --text-primary: #e8eaf0;
+  --text-secondary: #9298a5;
+
+  /* Typography */
+  --font-primary: "Inter", sans-serif;
+
+  /* Effects */
+  --transition: all 0.3s ease;
+  --border-color: rgba(255, 255, 255, 0.08);
+}
