@@ -2,7 +2,7 @@
 import { motion } from "framer-motion";
 import { ArrowDown, ArrowRight } from "lucide-react";
 import styles from "./Hero.module.css";
-import cvFile from "../../assets/cv/Mohaned-Mohamed-CV.pdf";
+import cvFile from "../../assets/CV/Mohaned-Mohamed-CV.pdf";
 import { useState } from "react";
 import { Download, Check } from "lucide-react";
 
